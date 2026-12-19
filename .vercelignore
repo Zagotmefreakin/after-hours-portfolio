@@ -1,0 +1,9 @@
+.git
+.claude
+reports
+node_modules
+dist
+*.md
+*.map
+.env*
+*.log

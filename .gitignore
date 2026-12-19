@@ -1,0 +1,23 @@
+node_modules
+dist
+.DS_Store
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+.claude/settings.local.json
+
+# Generated files and private review material
+/reports/
+.vite/
+.cache/
+coverage/
+*.tsbuildinfo
+*.log
+.vercel/

@@ -1,0 +1,18 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" }]
+    }
+  ],
+  "rewrites": [
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/work/void", "destination": "/index.html" },
+    { "source": "/work/crypt", "destination": "/index.html" },
+    { "source": "/becoming", "destination": "/index.html" },
+    { "source": "/basement", "destination": "/index.html" }
+  ]
+}

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <link rel="icon" href="data:,"><title>AFTER HOURS — Manan Gulati</title>
+  <meta name="description" content="Manan Gulati — creative technologist in progress. Software, sound and streetwear, explored as a street corner at 02:43." />
+  <meta property="og:title" content="AFTER HOURS — Manan Gulati" />
+  <meta property="og:description" content="An unfinished world by an unfinished person." />
+  <meta name="theme-color" content="#101011" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <a class="skip" href="#index">Skip to the index</a>
+
+  <canvas id="world" aria-hidden="true"></canvas>
+
+  <header class="bar">
+    <a class="mark" href="/" data-route="/"><span>AFTER HOURS</span> <time id="clock">02:43</time></a>
+    <div class="bar-r">
+      <button id="btn-index" class="chip" aria-controls="index" aria-expanded="false">Index <kbd>I</kbd></button>
+      <button id="btn-sound" class="chip" aria-pressed="false">Sound off</button>
+    </div>
+  </header>
+
+  <!-- Hotspot buttons: real, focusable controls positioned over objects in the world. -->
+  <div id="spots" role="group" aria-label="Things on this street"></div>
+  <div id="hint" aria-hidden="true"></div>
+
+  <!-- Object panel -->
+  <aside id="panel" hidden>
+    <p class="p-place"></p>
+    <h1 class="p-title"></h1>
+    <p class="p-status"></p>
+    <div class="p-body"></div>
+    <button class="p-back chip"><span class="only-3d">← Back to the street <kbd>Esc</kbd></span><span class="only-print">← Back to the running order</span></button>
+  </aside>
+
+  <!-- The Quick Index: the whole portfolio, readable without WebGL, JavaScript or patience. -->
+  <nav id="index" aria-label="Quick index" class="sheet">
+    <div class="sheet-in">
+      <header>
+        <p class="kicker">RUNNING ORDER · ONE NIGHT ONLY · EVERY NIGHT</p>
+        <p class="edition only-print">PRINTED EDITION · TONIGHT THE STREET COMES ON PAPER</p>
+        <h1>Manan Gulati</h1>
+        <p class="lede">Creative technologist in progress. Software, sound, streetwear and mountains — somewhere between sound, software and human experience.</p>
+      </header>
+      <ol class="ro">
+        <li><a href="/about" data-route="/about"><time>02:43</time><b>The Wall</b><span>Who this is</span><em>about</em></a></li>
+        <li><a href="/work/void" data-route="/work/void"><time>02:51</time><b>VOID</b><span>Ad-free Android TV launcher · Kotlin</span><em>released v1.0.0</em></a></li>
+        <li><a href="/work/crypt" data-route="/work/crypt"><time>03:07</time><b>CRYPT</b><span>Underground music discovery engine</span><em>in build</em></a></li>
+        <li><a href="/becoming" data-route="/becoming"><time>03:33</time><b>The puddle</b><span>SymphonyGraph · VAEL · what's next</span><em>live prototypes</em></a></li>
+        <li><a href="/basement" data-route="/basement"><time>04:04</time><b>Basement</b><span>AURA and other unfinished things</span><em>planned</em></a></li>
+      </ol>
+      <div class="cols">
+        <section>
+          <h2>Elsewhere</h2>
+          <ul>
+            <li><a href="mailto:manangulati40@gmail.com">Email — manangulati40@gmail.com</a></li>
+            <li><a href="https://github.com/Itachi0099" rel="me">GitHub — Itachi0099</a></li>
+            <li><a href="https://music-taste-graph.vercel.app/">SymphonyGraph (live)</a></li>
+            <li><a href="https://vael-eight.vercel.app/">VAEL (live)</a></li>
+          </ul>
+        </section>
+        <section class="only-3d">
+          <h2>How to walk</h2>
+          <ul class="keys">
+            <li>Click or tap things on the street</li>
+            <li><kbd>Tab</kbd> cycles them · <kbd>Esc</kbd> steps back</li>
+            <li><kbd>I</kbd> this index · <kbd>S</kbd> sound</li>
+            <li>Look down at the water.</li>
+          </ul>
+        </section>
+        <section class="only-print">
+          <h2>This edition</h2>
+          <p class="note">The street could not be drawn in this browser, so tonight it comes on paper. Every room is here in type: choose one from the running order.</p>
+        </section>
+      </div>
+      <button id="close-index" class="chip only-3d">Close <kbd>Esc</kbd></button>
+    </div>
+  </nav>
+
+  <div id="intro" aria-hidden="true">
+    <p class="i1">02:43</p>
+    <p class="i2">AFTER HOURS</p>
+    <p class="i3">an unfinished world by an unfinished person</p>
+    <button id="skip" class="chip">Enter <kbd>↵</kbd></button>
+  </div>
+
+  <p id="loading" role="status">Setting up the street. The running order is ready now: <b>Index</b>, top right.</p>
+
+  <div id="fade" aria-hidden="true"></div>
+  <pre id="stats" hidden></pre>
+  <div id="toast" role="status"></div>
+
+  <noscript><style>#intro,#world,.bar-r,#loading,.only-3d{display:none!important}.only-print{display:revert!important}html,body{overflow:auto!important}#index{display:block;position:static;background:none}</style></noscript>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
