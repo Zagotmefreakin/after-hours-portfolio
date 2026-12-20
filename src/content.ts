@@ -31,7 +31,7 @@ export const ENTRIES: Entry[] = [
     ],
     links: [
       { label: 'Email — manangulati40@gmail.com', href: 'mailto:manangulati40@gmail.com' },
-      { label: 'GitHub — Itachi0099', href: 'https://github.com/Itachi0099' },
+      { label: 'GitHub — Zagotmefreakin', href: 'https://github.com/Zagotmefreakin' },
     ],
   },
   {
@@ -47,7 +47,7 @@ export const ENTRIES: Entry[] = [
       'Runs on a TCL 43S5K (Android TV 14). Recent work: Aura edge-glow paced to vsync (~15 fps hold), and stopping the hidden Home layer redrawing behind the app drawer — idle drawer frames 190 → 0 over 15 s on the emulator.',
       'Google TV stays the system Home. VOID never replaces it.',
     ],
-    links: [{ label: 'Source — github.com/Itachi0099/VOID', href: 'https://github.com/Itachi0099/VOID' }],
+    links: [{ label: 'Source — github.com/Zagotmefreakin/VOID', href: 'https://github.com/Zagotmefreakin/VOID' }],
   },
   {
     id: 'door',
@@ -95,7 +95,7 @@ export const ENTRIES: Entry[] = [
 ];
 
 export const CONTACT = {
-  github: 'https://github.com/Itachi0099',
+  github: 'https://github.com/Zagotmefreakin',
   email: 'manangulati40@gmail.com', // confirmed by Manan for public display, 2026-12-19
 };
 
