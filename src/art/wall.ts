@@ -130,7 +130,7 @@ function posterVoid(c: CanvasRenderingContext2D, w: number, _h: number) {
   print(c, 'no ads · no clutter', 22, 220, MONO(14), '#d8d4c8')
   print(c, 'drive it with the remote', 22, 238, MONO(14), '#d8d4c8')
   c.fillStyle = '#d8d4c8'; c.fillRect(22, 256, w - 44, 1.5)
-  print(c, 'github.com/Zagotmefreakin/VOID', 22, 280, MONO(13, 700), '#f0ede4')
+  print(c, 'github.com/Zagotmefreakin/VOID', 22, 280, MONO(11, 700), '#f0ede4')
 }
 
 type Tear = 'tl' | 'tr' | 'bl' | 'br' | 'l' | 'r'
